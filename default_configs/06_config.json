@@ -1,0 +1,22 @@
+{
+  "SAE_CHECKPOINT_PATH": "/home_2/28m_gov@lab.graphicon.ru/SAE/xIQA/logs/arniqa_logs/ARNIQA_layer5_lambda5e-4_scale1_exp37/checkpoints/last.ckpt",
+  "DATASET": "kadid10k",
+  "DATASET_ROOT": "/home_2/28m_gov@lab.graphicon.ru/SAE/Kadid",
+  "CACHE_DIR": "/home_2/28m_gov@lab.graphicon.ru/SAE/xIQA/logs/arniqa_logs/ARNIQA_layer5_lambda5e-4_scale1_exp37/cache",
+  "IMAGE_LIMIT": 1000,
+  "IMAGE_RANDOM_STATE": 42,
+  "AGGREGATION_MODES": ["mean", "max", "sum"],
+  "DEFAULT_AGGREGATION_MODE": "mean",
+  "UMAP_PARAMS": {
+    "n_neighbors": 15,
+    "min_dist": 0.1,
+    "metric": "cosine",
+    "n_components": 2,
+    "init": "spectral",
+    "spread": 1.0,
+    "low_memory": true,
+    "random_state": 42
+  },
+  "KADID_MIN_DISTORTION_LEVEL": 3,
+  "KADID_MAX_DISTORTION_LEVEL": 5
+}

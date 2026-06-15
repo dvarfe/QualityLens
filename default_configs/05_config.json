@@ -1,0 +1,30 @@
+{
+  "SAE_CHECKPOINT_PATH": "",
+  "CACHE_DIR": "../analysis/cache/kadid10k/acts_cache.npz",
+  "DATASET_ROOT": "/home_2/28m_gov@lab.graphicon.ru/SAE/Kadid",
+  "DATASET": "kadid10k",
+  "FEATURE_IDS": [
+    27,
+    83,
+    112
+  ],
+  "DEFAULT_FEATURE_ID": 27,
+  "IMAGE_LIMIT": null,
+  "THUMB_SIZE": 140,
+  "UMAP_PARAMS": {
+    "n_neighbors": 15,
+    "min_dist": 0.1,
+    "metric": "cosine",
+    "n_components": 2,
+    "init": "spectral",
+    "spread": 1.0,
+    "low_memory": true,
+    "random_state": 42
+  },
+  "KADID_MIN_DISTORTION_LEVEL": 1,
+  "KADID_MAX_DISTORTION_LEVEL": 5,
+  "DEVICE": "cuda",
+  "BATCH_SIZE": 32,
+  "NUM_WORKERS": 4,
+  "CROP_SIZE": 224
+}

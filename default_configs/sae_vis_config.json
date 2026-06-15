@@ -1,0 +1,113 @@
+{
+  "SAE_CHECKPOINT_PATH": "/mnt/data/logs/ARNIQA_layer3_lambda1e-5_scale1_exp2/checkpoint-200200",
+  "DATASETS_ROOT": "/mnt/data/SAE/Kadid",
+  "CACHE_DIR": "/mnt/data/logs/ARNIQA_layer3_lambda1e-5_scale1_exp2/checkpoint-200200/cache",
+  "DATASET": "kadid10k",
+  "CROP_SIZE": 224,
+  "DOWNSCALE_FACTOR": 2,
+  "BATCH_SIZE": 32,
+  "NUM_WORKERS": 4,
+  "DEVICE": "cuda",
+  "ACTIVATION_STEPS_TO_KEEP": [],
+  "CORR_TOP_K": 30,
+  "HEATMAP_CRITERION": "max",
+  "N_TOP_FEATURES_HEATMAPS": 3,
+  "N_IMAGES_PER_FEATURE": 5,
+  "HEATMAP_AGGREGATIONS": [
+    "max",
+    "mean_acts",
+    "sum"
+  ],
+  "FEATURE_FILTERS": [
+    {
+      "name": "nonzero_max",
+      "params": {}
+    },
+    {
+      "name": "kruskal_wallis",
+      "params": {
+        "alpha": 0.05,
+        "group_col": "dist_type",
+        "min_group_size": 3
+      }
+    }
+  ],
+  "SELECTOR_CONFIGS": [
+    {
+      "name": "topk_abs_corr",
+      "params": {},
+      "top_k": 20
+    },
+    {
+      "name": "topk_mi",
+      "params": {},
+      "top_k": 20
+    },
+    {
+      "name": "topk_auc",
+      "params": {
+        "category": "type",
+        "level": "patch"
+      },
+      "top_k": 20
+    },
+    {
+      "name": "topk_auc",
+      "params": {
+        "category": "type",
+        "level": "image"
+      },
+      "top_k": 20
+    },
+    {
+      "name": "topk_auc",
+      "params": {
+        "category": "group",
+        "level": "patch"
+      },
+      "top_k": 20
+    },
+    {
+      "name": "topk_auc",
+      "params": {
+        "category": "group",
+        "level": "image"
+      },
+      "top_k": 20
+    },
+    {
+      "name": "paired_delta",
+      "params": {
+        "delta_mode": "abs",
+        "category": "type"
+      },
+      "top_k": 20
+    },
+    {
+      "name": "topk_iou",
+      "params": {
+        "category": "type"
+      },
+      "top_k": 20
+    },
+    {
+      "name": "topk_iou",
+      "params": {
+        "category": "group"
+      },
+      "top_k": 20
+    }
+  ],
+  "SCATTER_TOP_K_PATCHES": 1000,
+  "SCATTER_GROUP_NAME": "blur",
+  "SCATTER_BACKEND": "matplotlib",
+  "SCATTER_METRICS": [
+    "entropy",
+    "iou"
+  ],
+  "BUILD_CACHE_IF_MISSING": true,
+  "SAVE_TABULAR_ARTIFACTS": false,
+  "SHOW_PROGRESS_BARS": true,
+  "KADID_MIN_DISTORTION_LEVEL": 3,
+  "KADID_MAX_DISTORTION_LEVEL": 5
+}

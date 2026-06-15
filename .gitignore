@@ -1,0 +1,14 @@
+__pycache__/
+.cache/
+logs/
+tf_projector/
+scripts/
+tests/
+datasets/
+logs
+generated/
+examples/
+analysis/tools/migrate_*.py
+analysis/tools/fix_*.py
+notebooks/*
+!notebooks/demo.ipynb
